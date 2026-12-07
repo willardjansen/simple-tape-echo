@@ -34,7 +34,7 @@ tracks you want to throw into it, and ride the send, **Intensity** and **Repeat 
 - **Cubase** (untested): add it to an FX track (*Project > Add Track > Effect*), then use
   the sends of your audio/instrument tracks.
 - **Ableton Live** (untested): put it on a Return track and use the Send knobs.
-- **Bitwig** (untested): use the CLAP on an FX track.
+- **Bitwig** (tested): use the CLAP on an FX track.
 
 **Tricks**
 
