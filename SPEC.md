@@ -66,4 +66,4 @@ spring input = send + 0.35 * echo (modes 5-12)
 - Input VU meter, per-head level/pan, reverse heads.
 - MIDI note to trigger Motor Kill / spin-up (like Simple Stutter's Brake).
 - Resizable editor.
-- macOS build (CI ready, commented out until tried on a Mac).
+- macOS: try the CI build in a DAW on a Mac.

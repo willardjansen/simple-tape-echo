@@ -18,5 +18,6 @@ mid-70s units, plus the things the hardware never had.
   tape sweeps).
 - **12 presets**, from Dub Echo and Slapback to Siren Sweep and Stereo Drift.
 
-**Windows only** for now, VST3 and CLAP. **Tested in Bitwig** (CLAP). Cubase and Ableton
+**Windows and macOS** (universal), VST3 and CLAP. The macOS build has not been
+tested in a DAW yet. **Tested in Bitwig on Windows** (CLAP). Cubase and Ableton
 Live should work but are untested. See `INSTALL.md` in the download.
