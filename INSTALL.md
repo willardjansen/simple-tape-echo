@@ -25,8 +25,8 @@ Then rescan plugins in your DAW.
 
 ### macOS
 
-The build is universal (Apple Silicon and Intel) and needs macOS 11 or later. It has not
-been tested in a DAW on macOS yet. Unzip and put `Simple Tape Echo.vst3` in:
+The build is universal (Apple Silicon and Intel) and needs macOS 11 or later. It has
+been tested in Cubase on macOS. Unzip and put `Simple Tape Echo.vst3` in:
 
 ```
 /Library/Audio/Plug-Ins/VST3/
@@ -60,10 +60,10 @@ Then rescan plugins in your DAW.
 **On a send/return (FX) track** (the classic dub way): set **Dry** to 0%, send the
 tracks you want to throw into it, and ride the send, **Intensity** and **Repeat Rate**.
 
-- **Cubase** (untested): add it to an FX track (*Project > Add Track > Effect*), then use
+- **Cubase**: add it to an FX track (*Project > Add Track > Effect*), then use
   the sends of your audio/instrument tracks.
-- **Ableton Live** (untested): put it on a Return track and use the Send knobs.
-- **Bitwig** (tested): use the CLAP on an FX track.
+- **Ableton Live**: put it on a Return track and use the Send knobs.
+- **Bitwig**: use the CLAP on an FX track.
 
 **Tricks**
 
