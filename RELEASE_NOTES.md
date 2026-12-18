@@ -1,3 +1,11 @@
+## Simple Tape Echo 0.1.1
+
+The first macOS build. The plugin itself is unchanged from 0.1.0, so on Windows there is no
+need to update.
+
+- **macOS download**, VST3 and CLAP, universal (Apple Silicon and Intel), for macOS 11 or later.
+  It is not notarised, so you need to clear the quarantine flag once: see `INSTALL.md`.
+
 ## Simple Tape Echo 0.1.0
 
 The first release: a free three-head tape echo with a spring reverb, in the style of the
